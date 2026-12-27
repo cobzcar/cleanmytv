@@ -21,9 +21,6 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Installer Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Compiler l'APK
         working-directory: ${{ github.event.inputs.addon_dir }}
         run: |
